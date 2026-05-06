@@ -1,0 +1,21 @@
+Name: Suresh Sharma
+Experience: 11 years
+Location: Mumbai
+
+Skills:
+- Programming: C#, Python
+- Domains: Data Science
+- Tools: Kafka, TensorFlow, FastAPI
+
+Experience:
+- Company: Tech Mahindra
+- Role: Machine Learning Engineer
+- Duration: 2014–2025
+- Key Work: Worked on Data Science solutions using Python
+
+Projects:
+- Recommendation System
+- Tech Stack: C#, Python, Kafka, TensorFlow
+
+Education:
+- B.Tech in Computer Science

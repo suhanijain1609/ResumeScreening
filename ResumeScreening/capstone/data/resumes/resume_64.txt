@@ -1,0 +1,21 @@
+Name: Anjali Jain
+Experience: 10 years
+Location: Chennai
+
+Skills:
+- Programming: C++, Python, Perl
+- Domains: Backend Systems, NLP
+- Tools: Docker, PyTorch, TensorFlow
+
+Experience:
+- Company: Infosys
+- Role: Backend Developer
+- Duration: 2015–2025
+- Key Work: Worked on Backend Systems solutions using Python
+
+Projects:
+- E-commerce Backend
+- Tech Stack: C++, Python, Perl, Docker, PyTorch
+
+Education:
+- B.Tech in Computer Science

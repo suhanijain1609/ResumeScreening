@@ -1,0 +1,21 @@
+Name: Kavya Menon
+Experience: 5 years
+Location: Hyderabad
+
+Skills:
+- Programming: Perl, Python
+- Domains: Data Science
+- Tools: Docker, PyTorch, AWS, Kafka
+
+Experience:
+- Company: TCS
+- Role: Machine Learning Engineer
+- Duration: 2020–2025
+- Key Work: Worked on Data Science solutions using Python
+
+Projects:
+- Chatbot Application
+- Tech Stack: Perl, Python, Docker, PyTorch
+
+Education:
+- B.Tech in Computer Science

@@ -1,0 +1,21 @@
+Name: Vikram Gupta
+Experience: 2 years
+Location: Delhi
+
+Skills:
+- Programming: Perl
+- Domains: Gen AI, NLP
+- Tools: Spring Boot, RabbitMQ
+
+Experience:
+- Company: Wipro
+- Role: Data Scientist
+- Duration: 2023–2025
+- Key Work: Worked on NLP solutions using Perl
+
+Projects:
+- E-commerce Backend
+- Tech Stack: Perl, Spring Boot, RabbitMQ
+
+Education:
+- B.Tech in Computer Science

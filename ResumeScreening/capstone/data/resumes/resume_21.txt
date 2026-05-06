@@ -1,0 +1,21 @@
+Name: Rahul Menon
+Experience: 12 years
+Location: Delhi
+
+Skills:
+- Programming: Python
+- Domains: Machine Learning, Backend Systems
+- Tools: RabbitMQ, TensorFlow, Azure
+
+Experience:
+- Company: Wipro
+- Role: Senior Software Engineer
+- Duration: 2013–2025
+- Key Work: Worked on Machine Learning solutions using Python
+
+Projects:
+- Resume Parser
+- Tech Stack: Python, RabbitMQ, TensorFlow
+
+Education:
+- B.Tech in Computer Science

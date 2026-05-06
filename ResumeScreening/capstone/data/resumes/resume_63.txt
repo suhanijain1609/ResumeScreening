@@ -1,0 +1,21 @@
+Name: Kavya Verma
+Experience: 8 years
+Location: Chennai
+
+Skills:
+- Programming: Python, C++
+- Domains: Data Science
+- Tools: TensorFlow, Azure, PyTorch, Kubernetes
+
+Experience:
+- Company: Accenture
+- Role: AI Engineer
+- Duration: 2017–2025
+- Key Work: Worked on Data Science solutions using C++
+
+Projects:
+- Fraud Detection System
+- Tech Stack: Python, C++, TensorFlow, Azure
+
+Education:
+- B.Tech in Computer Science

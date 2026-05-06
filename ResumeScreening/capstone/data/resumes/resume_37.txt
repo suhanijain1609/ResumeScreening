@@ -1,0 +1,21 @@
+Name: Nikhil Iyer
+Experience: 6 years
+Location: Delhi
+
+Skills:
+- Programming: Perl, Java, C#
+- Domains: Machine Learning, NLP
+- Tools: Kubernetes, Azure, Docker, PyTorch
+
+Experience:
+- Company: HCL
+- Role: Machine Learning Engineer
+- Duration: 2019–2025
+- Key Work: Worked on NLP solutions using Perl
+
+Projects:
+- Fraud Detection System
+- Tech Stack: Perl, Java, C#, Kubernetes, Azure
+
+Education:
+- B.Tech in Computer Science

@@ -1,0 +1,21 @@
+Name: Neha Singh
+Experience: 1 years
+Location: Delhi
+
+Skills:
+- Programming: C++
+- Domains: Gen AI, Machine Learning
+- Tools: Spring Boot, Kubernetes, PyTorch, Azure
+
+Experience:
+- Company: HCL
+- Role: Data Scientist
+- Duration: 2024–2025
+- Key Work: Worked on Machine Learning solutions using C++
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: C++, Spring Boot, Kubernetes
+
+Education:
+- B.Tech in Computer Science

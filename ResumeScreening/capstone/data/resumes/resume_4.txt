@@ -1,0 +1,21 @@
+Name: Suresh Reddy
+Experience: 4 years
+Location: Chennai
+
+Skills:
+- Programming: Python, Perl
+- Domains: Backend Systems, NLP
+- Tools: Spring Boot, Kafka, PyTorch
+
+Experience:
+- Company: HCL
+- Role: AI Engineer
+- Duration: 2021–2025
+- Key Work: Worked on Backend Systems solutions using Python
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: Python, Perl, Spring Boot, Kafka
+
+Education:
+- B.Tech in Computer Science

@@ -1,0 +1,21 @@
+Name: Pooja Reddy
+Experience: 2 years
+Location: Hyderabad
+
+Skills:
+- Programming: C++, Java
+- Domains: Machine Learning, Gen AI
+- Tools: PyTorch, RabbitMQ, FastAPI, TensorFlow
+
+Experience:
+- Company: TCS
+- Role: Software Engineer
+- Duration: 2023–2025
+- Key Work: Worked on Gen AI solutions using C++
+
+Projects:
+- Fraud Detection System
+- Tech Stack: C++, Java, PyTorch, RabbitMQ
+
+Education:
+- B.Tech in Computer Science

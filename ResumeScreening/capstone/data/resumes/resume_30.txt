@@ -1,0 +1,21 @@
+Name: Priya Agarwal
+Experience: 4 years
+Location: Hyderabad
+
+Skills:
+- Programming: C#, Perl, Java
+- Domains: Data Science, Backend Systems
+- Tools: RabbitMQ, TensorFlow
+
+Experience:
+- Company: Cognizant
+- Role: Software Engineer
+- Duration: 2021–2025
+- Key Work: Worked on Data Science solutions using C#
+
+Projects:
+- Fraud Detection System
+- Tech Stack: C#, Perl, Java, RabbitMQ, TensorFlow
+
+Education:
+- B.Tech in Computer Science

@@ -1,0 +1,21 @@
+Name: Ritu Kumar
+Experience: 6 years
+Location: Bangalore
+
+Skills:
+- Programming: C#
+- Domains: NLP, Machine Learning
+- Tools: Spring Boot, RabbitMQ
+
+Experience:
+- Company: Tech Mahindra
+- Role: Backend Developer
+- Duration: 2019–2025
+- Key Work: Worked on Machine Learning solutions using C#
+
+Projects:
+- E-commerce Backend
+- Tech Stack: C#, Spring Boot, RabbitMQ
+
+Education:
+- B.Tech in Computer Science

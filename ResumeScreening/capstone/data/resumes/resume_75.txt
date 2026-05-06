@@ -1,0 +1,21 @@
+Name: Priya Menon
+Experience: 12 years
+Location: Hyderabad
+
+Skills:
+- Programming: Perl, Python
+- Domains: Data Science
+- Tools: Docker, FastAPI
+
+Experience:
+- Company: HCL
+- Role: Backend Developer
+- Duration: 2013–2025
+- Key Work: Worked on Data Science solutions using Perl
+
+Projects:
+- Recommendation System
+- Tech Stack: Perl, Python, Docker, FastAPI
+
+Education:
+- B.Tech in Computer Science

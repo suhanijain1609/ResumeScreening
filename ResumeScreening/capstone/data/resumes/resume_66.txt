@@ -1,0 +1,21 @@
+Name: Kavya Gupta
+Experience: 6 years
+Location: Delhi
+
+Skills:
+- Programming: Python, C++, C#
+- Domains: Machine Learning, NLP
+- Tools: AWS, FastAPI, Azure
+
+Experience:
+- Company: Wipro
+- Role: Senior Software Engineer
+- Duration: 2019–2025
+- Key Work: Worked on NLP solutions using C#
+
+Projects:
+- Recommendation System
+- Tech Stack: Python, C++, C#, AWS, FastAPI
+
+Education:
+- B.Tech in Computer Science

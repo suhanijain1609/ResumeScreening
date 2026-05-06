@@ -1,0 +1,21 @@
+Name: Suresh Gupta
+Experience: 9 years
+Location: Hyderabad
+
+Skills:
+- Programming: Python, C#, Perl
+- Domains: Gen AI, Data Science
+- Tools: Azure, Spring Boot
+
+Experience:
+- Company: Wipro
+- Role: Machine Learning Engineer
+- Duration: 2016–2025
+- Key Work: Worked on Data Science solutions using Perl
+
+Projects:
+- Fraud Detection System
+- Tech Stack: Python, C#, Perl, Azure, Spring Boot
+
+Education:
+- B.Tech in Computer Science

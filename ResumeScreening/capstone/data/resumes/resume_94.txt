@@ -1,0 +1,21 @@
+Name: Rohit Jain
+Experience: 5 years
+Location: Mumbai
+
+Skills:
+- Programming: C#
+- Domains: NLP
+- Tools: PyTorch, Azure, AWS, Kubernetes
+
+Experience:
+- Company: Wipro
+- Role: Software Engineer
+- Duration: 2020–2025
+- Key Work: Worked on NLP solutions using C#
+
+Projects:
+- Recommendation System
+- Tech Stack: C#, PyTorch, Azure
+
+Education:
+- B.Tech in Computer Science

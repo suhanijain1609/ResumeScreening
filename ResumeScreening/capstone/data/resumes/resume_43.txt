@@ -1,0 +1,21 @@
+Name: Anjali Menon
+Experience: 10 years
+Location: Pune
+
+Skills:
+- Programming: Perl, Java, Python
+- Domains: NLP
+- Tools: Docker, TensorFlow
+
+Experience:
+- Company: TCS
+- Role: Data Scientist
+- Duration: 2015–2025
+- Key Work: Worked on NLP solutions using Java
+
+Projects:
+- Fraud Detection System
+- Tech Stack: Perl, Java, Python, Docker, TensorFlow
+
+Education:
+- B.Tech in Computer Science

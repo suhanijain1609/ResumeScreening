@@ -1,0 +1,21 @@
+Name: Sanjay Gupta
+Experience: 5 years
+Location: Mumbai
+
+Skills:
+- Programming: C#, Java
+- Domains: Machine Learning, NLP
+- Tools: Docker, Azure, Kafka, AWS
+
+Experience:
+- Company: Infosys
+- Role: Senior Software Engineer
+- Duration: 2020–2025
+- Key Work: Worked on Machine Learning solutions using Java
+
+Projects:
+- Chatbot Application
+- Tech Stack: C#, Java, Docker, Azure
+
+Education:
+- B.Tech in Computer Science

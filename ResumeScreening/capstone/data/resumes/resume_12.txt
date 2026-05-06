@@ -1,0 +1,21 @@
+Name: Vikram Reddy
+Experience: 7 years
+Location: Bangalore
+
+Skills:
+- Programming: Java, Python
+- Domains: Machine Learning, NLP
+- Tools: AWS, Azure
+
+Experience:
+- Company: Cognizant
+- Role: Software Engineer
+- Duration: 2018–2025
+- Key Work: Worked on NLP solutions using Python
+
+Projects:
+- Resume Parser
+- Tech Stack: Java, Python, AWS, Azure
+
+Education:
+- B.Tech in Computer Science

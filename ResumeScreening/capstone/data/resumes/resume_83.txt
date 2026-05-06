@@ -1,0 +1,21 @@
+Name: Pooja Jain
+Experience: 1 years
+Location: Pune
+
+Skills:
+- Programming: Java, Python
+- Domains: Data Science
+- Tools: Docker, FastAPI, PyTorch, Spring Boot
+
+Experience:
+- Company: TCS
+- Role: Machine Learning Engineer
+- Duration: 2024–2025
+- Key Work: Worked on Data Science solutions using Java
+
+Projects:
+- E-commerce Backend
+- Tech Stack: Java, Python, Docker, FastAPI
+
+Education:
+- B.Tech in Computer Science

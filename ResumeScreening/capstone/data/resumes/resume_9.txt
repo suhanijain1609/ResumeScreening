@@ -1,0 +1,21 @@
+Name: Amit Sharma
+Experience: 2 years
+Location: Mumbai
+
+Skills:
+- Programming: Python
+- Domains: Machine Learning, Data Science
+- Tools: Kubernetes, Azure
+
+Experience:
+- Company: Wipro
+- Role: AI Engineer
+- Duration: 2023–2025
+- Key Work: Worked on Machine Learning solutions using Python
+
+Projects:
+- E-commerce Backend
+- Tech Stack: Python, Kubernetes, Azure
+
+Education:
+- B.Tech in Computer Science

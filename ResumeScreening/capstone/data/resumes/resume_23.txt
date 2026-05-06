@@ -1,0 +1,21 @@
+Name: Suresh Agarwal
+Experience: 6 years
+Location: Bangalore
+
+Skills:
+- Programming: C++
+- Domains: Machine Learning, NLP
+- Tools: Spring Boot, RabbitMQ, FastAPI, TensorFlow
+
+Experience:
+- Company: TCS
+- Role: Senior Software Engineer
+- Duration: 2019–2025
+- Key Work: Worked on NLP solutions using C++
+
+Projects:
+- E-commerce Backend
+- Tech Stack: C++, Spring Boot, RabbitMQ
+
+Education:
+- B.Tech in Computer Science

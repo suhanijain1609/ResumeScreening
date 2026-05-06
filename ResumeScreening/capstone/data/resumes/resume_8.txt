@@ -1,0 +1,21 @@
+Name: Ritu Iyer
+Experience: 2 years
+Location: Bangalore
+
+Skills:
+- Programming: C#, Perl
+- Domains: NLP, Data Science
+- Tools: AWS, Kubernetes, Docker, Kafka
+
+Experience:
+- Company: Cognizant
+- Role: Senior Software Engineer
+- Duration: 2023–2025
+- Key Work: Worked on Data Science solutions using Perl
+
+Projects:
+- Recommendation System
+- Tech Stack: C#, Perl, AWS, Kubernetes
+
+Education:
+- B.Tech in Computer Science

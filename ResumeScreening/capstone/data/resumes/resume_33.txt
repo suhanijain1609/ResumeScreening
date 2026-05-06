@@ -1,0 +1,21 @@
+Name: Neha Reddy
+Experience: 4 years
+Location: Mumbai
+
+Skills:
+- Programming: C++, Python
+- Domains: Gen AI
+- Tools: TensorFlow, RabbitMQ, FastAPI
+
+Experience:
+- Company: Wipro
+- Role: AI Engineer
+- Duration: 2021–2025
+- Key Work: Worked on Gen AI solutions using Python
+
+Projects:
+- E-commerce Backend
+- Tech Stack: C++, Python, TensorFlow, RabbitMQ
+
+Education:
+- B.Tech in Computer Science

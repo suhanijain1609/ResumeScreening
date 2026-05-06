@@ -1,0 +1,21 @@
+Name: Priya Mehta
+Experience: 10 years
+Location: Hyderabad
+
+Skills:
+- Programming: Python, C#
+- Domains: Machine Learning
+- Tools: AWS, TensorFlow, Kubernetes, Docker
+
+Experience:
+- Company: Capgemini
+- Role: Machine Learning Engineer
+- Duration: 2015–2025
+- Key Work: Worked on Machine Learning solutions using C#
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: Python, C#, AWS, TensorFlow
+
+Education:
+- B.Tech in Computer Science

@@ -1,0 +1,21 @@
+Name: Meera Jain
+Experience: 12 years
+Location: Mumbai
+
+Skills:
+- Programming: C++, Python
+- Domains: NLP, Machine Learning
+- Tools: Kubernetes, Spring Boot
+
+Experience:
+- Company: Accenture
+- Role: Data Scientist
+- Duration: 2013–2025
+- Key Work: Worked on Machine Learning solutions using C++
+
+Projects:
+- Chatbot Application
+- Tech Stack: C++, Python, Kubernetes, Spring Boot
+
+Education:
+- B.Tech in Computer Science

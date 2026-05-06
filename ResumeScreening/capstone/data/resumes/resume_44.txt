@@ -1,0 +1,21 @@
+Name: Arun Gupta
+Experience: 12 years
+Location: Hyderabad
+
+Skills:
+- Programming: Python
+- Domains: Gen AI
+- Tools: RabbitMQ, Kubernetes
+
+Experience:
+- Company: Tech Mahindra
+- Role: Senior Software Engineer
+- Duration: 2013–2025
+- Key Work: Worked on Gen AI solutions using Python
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: Python, RabbitMQ, Kubernetes
+
+Education:
+- B.Tech in Computer Science

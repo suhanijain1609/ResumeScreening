@@ -1,0 +1,21 @@
+Name: Ritu Jain
+Experience: 2 years
+Location: Chennai
+
+Skills:
+- Programming: Java, Python, C++
+- Domains: Backend Systems
+- Tools: RabbitMQ, Azure, Docker, Spring Boot
+
+Experience:
+- Company: Infosys
+- Role: Backend Developer
+- Duration: 2023–2025
+- Key Work: Worked on Backend Systems solutions using Python
+
+Projects:
+- Recommendation System
+- Tech Stack: Java, Python, C++, RabbitMQ, Azure
+
+Education:
+- B.Tech in Computer Science

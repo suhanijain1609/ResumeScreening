@@ -1,0 +1,21 @@
+Name: Vikram Mehta
+Experience: 4 years
+Location: Delhi
+
+Skills:
+- Programming: C++
+- Domains: Data Science, Backend Systems
+- Tools: Kafka, RabbitMQ, Docker, Azure
+
+Experience:
+- Company: Capgemini
+- Role: Senior Software Engineer
+- Duration: 2021–2025
+- Key Work: Worked on Data Science solutions using C++
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: C++, Kafka, RabbitMQ
+
+Education:
+- B.Tech in Computer Science

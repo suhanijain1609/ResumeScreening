@@ -1,0 +1,21 @@
+Name: Arun Sharma
+Experience: 6 years
+Location: Mumbai
+
+Skills:
+- Programming: C#, Perl
+- Domains: Machine Learning, Data Science
+- Tools: FastAPI, RabbitMQ, Azure
+
+Experience:
+- Company: HCL
+- Role: Data Scientist
+- Duration: 2019–2025
+- Key Work: Worked on Data Science solutions using C#
+
+Projects:
+- Resume Parser
+- Tech Stack: C#, Perl, FastAPI, RabbitMQ
+
+Education:
+- B.Tech in Computer Science

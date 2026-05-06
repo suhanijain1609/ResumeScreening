@@ -1,0 +1,21 @@
+Name: Sanjay Iyer
+Experience: 6 years
+Location: Delhi
+
+Skills:
+- Programming: C++
+- Domains: Gen AI
+- Tools: Kafka, Kubernetes, Spring Boot, TensorFlow
+
+Experience:
+- Company: Capgemini
+- Role: Backend Developer
+- Duration: 2019–2025
+- Key Work: Worked on Gen AI solutions using C++
+
+Projects:
+- Fraud Detection System
+- Tech Stack: C++, Kafka, Kubernetes
+
+Education:
+- B.Tech in Computer Science

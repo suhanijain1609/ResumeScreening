@@ -1,0 +1,21 @@
+Name: Divya Nair
+Experience: 4 years
+Location: Chennai
+
+Skills:
+- Programming: C#, C++, Python
+- Domains: Data Science, Backend Systems
+- Tools: TensorFlow, Docker, AWS
+
+Experience:
+- Company: Wipro
+- Role: Senior Software Engineer
+- Duration: 2021–2025
+- Key Work: Worked on Data Science solutions using C#
+
+Projects:
+- Recommendation System
+- Tech Stack: C#, C++, Python, TensorFlow, Docker
+
+Education:
+- B.Tech in Computer Science

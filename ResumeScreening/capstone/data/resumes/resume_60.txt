@@ -1,0 +1,21 @@
+Name: Manoj Sharma
+Experience: 11 years
+Location: Chennai
+
+Skills:
+- Programming: Java, Python
+- Domains: Data Science
+- Tools: Kafka, RabbitMQ
+
+Experience:
+- Company: TCS
+- Role: AI Engineer
+- Duration: 2014–2025
+- Key Work: Worked on Data Science solutions using Java
+
+Projects:
+- Fraud Detection System
+- Tech Stack: Java, Python, Kafka, RabbitMQ
+
+Education:
+- B.Tech in Computer Science

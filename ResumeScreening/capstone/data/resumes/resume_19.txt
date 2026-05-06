@@ -1,0 +1,21 @@
+Name: Nikhil Menon
+Experience: 7 years
+Location: Chennai
+
+Skills:
+- Programming: C++, Java
+- Domains: Backend Systems
+- Tools: Docker, TensorFlow, AWS
+
+Experience:
+- Company: Accenture
+- Role: Senior Software Engineer
+- Duration: 2018–2025
+- Key Work: Worked on Backend Systems solutions using C++
+
+Projects:
+- E-commerce Backend
+- Tech Stack: C++, Java, Docker, TensorFlow
+
+Education:
+- B.Tech in Computer Science

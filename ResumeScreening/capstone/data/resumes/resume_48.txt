@@ -1,0 +1,21 @@
+Name: Priya Iyer
+Experience: 6 years
+Location: Chennai
+
+Skills:
+- Programming: Java, C++
+- Domains: Data Science, Backend Systems
+- Tools: TensorFlow, Spring Boot, Azure, AWS
+
+Experience:
+- Company: Wipro
+- Role: AI Engineer
+- Duration: 2019–2025
+- Key Work: Worked on Backend Systems solutions using Java
+
+Projects:
+- Fraud Detection System
+- Tech Stack: Java, C++, TensorFlow, Spring Boot
+
+Education:
+- B.Tech in Computer Science

@@ -1,0 +1,21 @@
+Name: Arun Nair
+Experience: 7 years
+Location: Chennai
+
+Skills:
+- Programming: Perl, C++, Python
+- Domains: Data Science
+- Tools: Docker, Kafka, Azure
+
+Experience:
+- Company: Tech Mahindra
+- Role: Data Scientist
+- Duration: 2018–2025
+- Key Work: Worked on Data Science solutions using Perl
+
+Projects:
+- E-commerce Backend
+- Tech Stack: Perl, C++, Python, Docker, Kafka
+
+Education:
+- B.Tech in Computer Science

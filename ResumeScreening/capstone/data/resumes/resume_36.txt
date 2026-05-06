@@ -1,0 +1,21 @@
+Name: Ritu Agarwal
+Experience: 8 years
+Location: Hyderabad
+
+Skills:
+- Programming: C#
+- Domains: NLP, Machine Learning
+- Tools: FastAPI, RabbitMQ
+
+Experience:
+- Company: Cognizant
+- Role: Backend Developer
+- Duration: 2017–2025
+- Key Work: Worked on Machine Learning solutions using C#
+
+Projects:
+- Fraud Detection System
+- Tech Stack: C#, FastAPI, RabbitMQ
+
+Education:
+- B.Tech in Computer Science

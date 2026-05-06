@@ -1,0 +1,21 @@
+Name: Rahul Sharma
+Experience: 1 years
+Location: Pune
+
+Skills:
+- Programming: C#
+- Domains: NLP
+- Tools: RabbitMQ, Spring Boot
+
+Experience:
+- Company: Cognizant
+- Role: Software Engineer
+- Duration: 2024–2025
+- Key Work: Worked on NLP solutions using C#
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: C#, RabbitMQ, Spring Boot
+
+Education:
+- B.Tech in Computer Science

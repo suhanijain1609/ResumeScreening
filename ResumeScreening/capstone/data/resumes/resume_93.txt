@@ -1,0 +1,21 @@
+Name: Pooja Gupta
+Experience: 9 years
+Location: Mumbai
+
+Skills:
+- Programming: Python, C++, Perl
+- Domains: Gen AI
+- Tools: TensorFlow, Kubernetes
+
+Experience:
+- Company: Wipro
+- Role: AI Engineer
+- Duration: 2016–2025
+- Key Work: Worked on Gen AI solutions using Perl
+
+Projects:
+- Chatbot Application
+- Tech Stack: Python, C++, Perl, TensorFlow, Kubernetes
+
+Education:
+- B.Tech in Computer Science

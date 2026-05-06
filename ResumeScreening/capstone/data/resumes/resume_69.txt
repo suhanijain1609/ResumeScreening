@@ -1,0 +1,21 @@
+Name: Divya Singh
+Experience: 2 years
+Location: Pune
+
+Skills:
+- Programming: C++, C#
+- Domains: Data Science, Gen AI
+- Tools: Spring Boot, AWS, TensorFlow
+
+Experience:
+- Company: TCS
+- Role: Senior Software Engineer
+- Duration: 2023–2025
+- Key Work: Worked on Gen AI solutions using C#
+
+Projects:
+- E-commerce Backend
+- Tech Stack: C++, C#, Spring Boot, AWS
+
+Education:
+- B.Tech in Computer Science

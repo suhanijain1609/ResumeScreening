@@ -1,0 +1,21 @@
+Name: Priya Nair
+Experience: 8 years
+Location: Pune
+
+Skills:
+- Programming: Perl, Python, C#
+- Domains: NLP
+- Tools: FastAPI, Docker, Spring Boot, RabbitMQ
+
+Experience:
+- Company: Infosys
+- Role: Software Engineer
+- Duration: 2017–2025
+- Key Work: Worked on NLP solutions using Python
+
+Projects:
+- Chatbot Application
+- Tech Stack: Perl, Python, C#, FastAPI, Docker
+
+Education:
+- B.Tech in Computer Science

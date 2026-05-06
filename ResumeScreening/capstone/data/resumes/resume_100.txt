@@ -1,0 +1,21 @@
+Name: Rahul Iyer
+Experience: 12 years
+Location: Bangalore
+
+Skills:
+- Programming: C#, Python, C++
+- Domains: Gen AI
+- Tools: AWS, Kubernetes, Azure, RabbitMQ
+
+Experience:
+- Company: Tech Mahindra
+- Role: AI Engineer
+- Duration: 2013–2025
+- Key Work: Worked on Gen AI solutions using C#
+
+Projects:
+- Fraud Detection System
+- Tech Stack: C#, Python, C++, AWS, Kubernetes
+
+Education:
+- B.Tech in Computer Science

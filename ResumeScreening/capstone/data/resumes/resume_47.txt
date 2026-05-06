@@ -1,0 +1,21 @@
+Name: Divya Agarwal
+Experience: 7 years
+Location: Mumbai
+
+Skills:
+- Programming: C#
+- Domains: Machine Learning
+- Tools: AWS, Azure, Kubernetes
+
+Experience:
+- Company: Capgemini
+- Role: Backend Developer
+- Duration: 2018–2025
+- Key Work: Worked on Machine Learning solutions using C#
+
+Projects:
+- Resume Parser
+- Tech Stack: C#, AWS, Azure
+
+Education:
+- B.Tech in Computer Science

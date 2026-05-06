@@ -1,0 +1,21 @@
+Name: Pooja Sharma
+Experience: 6 years
+Location: Bangalore
+
+Skills:
+- Programming: Python
+- Domains: Machine Learning
+- Tools: Kafka, TensorFlow, RabbitMQ
+
+Experience:
+- Company: Accenture
+- Role: Machine Learning Engineer
+- Duration: 2019–2025
+- Key Work: Worked on Machine Learning solutions using Python
+
+Projects:
+- Recommendation System
+- Tech Stack: Python, Kafka, TensorFlow
+
+Education:
+- B.Tech in Computer Science

@@ -1,0 +1,21 @@
+Name: Vikram Jain
+Experience: 12 years
+Location: Chennai
+
+Skills:
+- Programming: C#, C++, Java
+- Domains: NLP
+- Tools: Azure, Spring Boot, Kubernetes, PyTorch
+
+Experience:
+- Company: Cognizant
+- Role: Data Scientist
+- Duration: 2013–2025
+- Key Work: Worked on NLP solutions using C#
+
+Projects:
+- Chatbot Application
+- Tech Stack: C#, C++, Java, Azure, Spring Boot
+
+Education:
+- B.Tech in Computer Science

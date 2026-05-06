@@ -1,0 +1,21 @@
+Name: Sanjay Mehta
+Experience: 7 years
+Location: Chennai
+
+Skills:
+- Programming: Java, Perl
+- Domains: Gen AI
+- Tools: AWS, RabbitMQ, Spring Boot
+
+Experience:
+- Company: Wipro
+- Role: Data Scientist
+- Duration: 2018–2025
+- Key Work: Worked on Gen AI solutions using Java
+
+Projects:
+- Fraud Detection System
+- Tech Stack: Java, Perl, AWS, RabbitMQ
+
+Education:
+- B.Tech in Computer Science

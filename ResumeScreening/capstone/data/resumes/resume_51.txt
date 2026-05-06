@@ -1,0 +1,21 @@
+Name: Nikhil Reddy
+Experience: 7 years
+Location: Delhi
+
+Skills:
+- Programming: Java, Python
+- Domains: NLP, Data Science
+- Tools: FastAPI, Docker, PyTorch
+
+Experience:
+- Company: Accenture
+- Role: Data Scientist
+- Duration: 2018–2025
+- Key Work: Worked on NLP solutions using Python
+
+Projects:
+- Chatbot Application
+- Tech Stack: Java, Python, FastAPI, Docker
+
+Education:
+- B.Tech in Computer Science

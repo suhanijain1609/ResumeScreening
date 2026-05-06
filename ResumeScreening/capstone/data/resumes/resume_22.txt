@@ -1,0 +1,21 @@
+Name: Arun Jain
+Experience: 2 years
+Location: Mumbai
+
+Skills:
+- Programming: Python, Perl, Java
+- Domains: Machine Learning
+- Tools: TensorFlow, Kubernetes, Azure, FastAPI
+
+Experience:
+- Company: Accenture
+- Role: Data Scientist
+- Duration: 2023–2025
+- Key Work: Worked on Machine Learning solutions using Java
+
+Projects:
+- E-commerce Backend
+- Tech Stack: Python, Perl, Java, TensorFlow, Kubernetes
+
+Education:
+- B.Tech in Computer Science

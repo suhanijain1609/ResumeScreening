@@ -1,0 +1,21 @@
+Name: Karthik Iyer
+Experience: 3 years
+Location: Hyderabad
+
+Skills:
+- Programming: Python
+- Domains: Backend Systems, Machine Learning
+- Tools: FastAPI, TensorFlow, RabbitMQ
+
+Experience:
+- Company: Accenture
+- Role: Senior Software Engineer
+- Duration: 2022–2025
+- Key Work: Worked on Backend Systems solutions using Python
+
+Projects:
+- Fraud Detection System
+- Tech Stack: Python, FastAPI, TensorFlow
+
+Education:
+- B.Tech in Computer Science

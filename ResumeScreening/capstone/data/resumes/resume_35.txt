@@ -1,0 +1,21 @@
+Name: Sneha Verma
+Experience: 8 years
+Location: Hyderabad
+
+Skills:
+- Programming: C++, C#
+- Domains: Data Science
+- Tools: PyTorch, AWS, TensorFlow, FastAPI
+
+Experience:
+- Company: Cognizant
+- Role: Machine Learning Engineer
+- Duration: 2017–2025
+- Key Work: Worked on Data Science solutions using C#
+
+Projects:
+- E-commerce Backend
+- Tech Stack: C++, C#, PyTorch, AWS
+
+Education:
+- B.Tech in Computer Science

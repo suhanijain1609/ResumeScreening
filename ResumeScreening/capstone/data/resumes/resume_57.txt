@@ -1,0 +1,21 @@
+Name: Divya Jain
+Experience: 1 years
+Location: Chennai
+
+Skills:
+- Programming: C++
+- Domains: Data Science, NLP
+- Tools: PyTorch, AWS, FastAPI, RabbitMQ
+
+Experience:
+- Company: Infosys
+- Role: Machine Learning Engineer
+- Duration: 2024–2025
+- Key Work: Worked on NLP solutions using C++
+
+Projects:
+- Fraud Detection System
+- Tech Stack: C++, PyTorch, AWS
+
+Education:
+- B.Tech in Computer Science

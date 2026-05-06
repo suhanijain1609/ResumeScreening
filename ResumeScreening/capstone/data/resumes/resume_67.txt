@@ -1,0 +1,21 @@
+Name: Ritu Mehta
+Experience: 11 years
+Location: Mumbai
+
+Skills:
+- Programming: C++, Java, Python
+- Domains: NLP
+- Tools: AWS, RabbitMQ
+
+Experience:
+- Company: Tech Mahindra
+- Role: Senior Software Engineer
+- Duration: 2014–2025
+- Key Work: Worked on NLP solutions using Python
+
+Projects:
+- Resume Parser
+- Tech Stack: C++, Java, Python, AWS, RabbitMQ
+
+Education:
+- B.Tech in Computer Science

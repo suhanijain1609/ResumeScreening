@@ -1,0 +1,21 @@
+Name: Nikhil Singh
+Experience: 4 years
+Location: Delhi
+
+Skills:
+- Programming: C#
+- Domains: Gen AI, NLP
+- Tools: Kafka, FastAPI
+
+Experience:
+- Company: HCL
+- Role: Machine Learning Engineer
+- Duration: 2021–2025
+- Key Work: Worked on Gen AI solutions using C#
+
+Projects:
+- Resume Parser
+- Tech Stack: C#, Kafka, FastAPI
+
+Education:
+- B.Tech in Computer Science

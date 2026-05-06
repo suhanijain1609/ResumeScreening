@@ -1,0 +1,21 @@
+Name: Rohit Verma
+Experience: 11 years
+Location: Pune
+
+Skills:
+- Programming: C++, Perl, Python
+- Domains: NLP, Gen AI
+- Tools: FastAPI, Kubernetes
+
+Experience:
+- Company: Cognizant
+- Role: Machine Learning Engineer
+- Duration: 2014–2025
+- Key Work: Worked on Gen AI solutions using Python
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: C++, Perl, Python, FastAPI, Kubernetes
+
+Education:
+- B.Tech in Computer Science

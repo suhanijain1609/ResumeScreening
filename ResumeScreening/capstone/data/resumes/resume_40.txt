@@ -1,0 +1,21 @@
+Name: Anjali Agarwal
+Experience: 3 years
+Location: Bangalore
+
+Skills:
+- Programming: C#, C++, Perl
+- Domains: Gen AI, Backend Systems
+- Tools: AWS, Kafka, Azure
+
+Experience:
+- Company: TCS
+- Role: AI Engineer
+- Duration: 2022–2025
+- Key Work: Worked on Gen AI solutions using C#
+
+Projects:
+- Chatbot Application
+- Tech Stack: C#, C++, Perl, AWS, Kafka
+
+Education:
+- B.Tech in Computer Science

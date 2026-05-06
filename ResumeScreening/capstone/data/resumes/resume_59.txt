@@ -1,0 +1,21 @@
+Name: Vikram Sharma
+Experience: 4 years
+Location: Hyderabad
+
+Skills:
+- Programming: C++
+- Domains: Data Science, NLP
+- Tools: Kafka, Spring Boot
+
+Experience:
+- Company: Tech Mahindra
+- Role: Data Scientist
+- Duration: 2021–2025
+- Key Work: Worked on NLP solutions using C++
+
+Projects:
+- Recommendation System
+- Tech Stack: C++, Kafka, Spring Boot
+
+Education:
+- B.Tech in Computer Science

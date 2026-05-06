@@ -1,0 +1,21 @@
+Name: Suresh Singh
+Experience: 1 years
+Location: Chennai
+
+Skills:
+- Programming: Perl, C#, Java
+- Domains: Data Science
+- Tools: AWS, Kubernetes, PyTorch, Spring Boot
+
+Experience:
+- Company: Capgemini
+- Role: Software Engineer
+- Duration: 2024–2025
+- Key Work: Worked on Data Science solutions using Java
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: Perl, C#, Java, AWS, Kubernetes
+
+Education:
+- B.Tech in Computer Science

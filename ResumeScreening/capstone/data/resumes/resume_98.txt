@@ -1,0 +1,21 @@
+Name: Divya Mehta
+Experience: 2 years
+Location: Hyderabad
+
+Skills:
+- Programming: Java, Perl
+- Domains: Machine Learning
+- Tools: RabbitMQ, FastAPI, AWS
+
+Experience:
+- Company: Capgemini
+- Role: Senior Software Engineer
+- Duration: 2023–2025
+- Key Work: Worked on Machine Learning solutions using Perl
+
+Projects:
+- Recommendation System
+- Tech Stack: Java, Perl, RabbitMQ, FastAPI
+
+Education:
+- B.Tech in Computer Science

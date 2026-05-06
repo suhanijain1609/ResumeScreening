@@ -1,0 +1,21 @@
+Name: Deepak Menon
+Experience: 7 years
+Location: Pune
+
+Skills:
+- Programming: C++
+- Domains: Machine Learning, Backend Systems
+- Tools: Spring Boot, Docker
+
+Experience:
+- Company: Accenture
+- Role: AI Engineer
+- Duration: 2018–2025
+- Key Work: Worked on Backend Systems solutions using C++
+
+Projects:
+- Resume Parser
+- Tech Stack: C++, Spring Boot, Docker
+
+Education:
+- B.Tech in Computer Science

@@ -1,0 +1,21 @@
+Name: Anjali Sharma
+Experience: 5 years
+Location: Hyderabad
+
+Skills:
+- Programming: Perl, Python, C++
+- Domains: Gen AI
+- Tools: RabbitMQ, PyTorch, Azure
+
+Experience:
+- Company: HCL
+- Role: Machine Learning Engineer
+- Duration: 2020–2025
+- Key Work: Worked on Gen AI solutions using C++
+
+Projects:
+- Chatbot Application
+- Tech Stack: Perl, Python, C++, RabbitMQ, PyTorch
+
+Education:
+- B.Tech in Computer Science

@@ -1,0 +1,21 @@
+Name: Anjali Kumar
+Experience: 1 years
+Location: Delhi
+
+Skills:
+- Programming: C++
+- Domains: Data Science
+- Tools: PyTorch, Kubernetes, Spring Boot
+
+Experience:
+- Company: TCS
+- Role: Data Scientist
+- Duration: 2024–2025
+- Key Work: Worked on Data Science solutions using C++
+
+Projects:
+- Chatbot Application
+- Tech Stack: C++, PyTorch, Kubernetes
+
+Education:
+- B.Tech in Computer Science

@@ -1,0 +1,21 @@
+Name: Pooja Mehta
+Experience: 12 years
+Location: Hyderabad
+
+Skills:
+- Programming: Java
+- Domains: NLP, Backend Systems
+- Tools: Kubernetes, AWS, PyTorch
+
+Experience:
+- Company: Cognizant
+- Role: AI Engineer
+- Duration: 2013–2025
+- Key Work: Worked on NLP solutions using Java
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: Java, Kubernetes, AWS
+
+Education:
+- B.Tech in Computer Science

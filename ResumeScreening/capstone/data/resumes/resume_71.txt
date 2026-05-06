@@ -1,0 +1,21 @@
+Name: Meera Sharma
+Experience: 1 years
+Location: Mumbai
+
+Skills:
+- Programming: Python, Java
+- Domains: NLP, Data Science
+- Tools: AWS, Spring Boot
+
+Experience:
+- Company: HCL
+- Role: Data Scientist
+- Duration: 2024–2025
+- Key Work: Worked on Data Science solutions using Java
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: Python, Java, AWS, Spring Boot
+
+Education:
+- B.Tech in Computer Science

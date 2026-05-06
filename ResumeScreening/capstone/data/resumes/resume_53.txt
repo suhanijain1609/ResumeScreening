@@ -1,0 +1,21 @@
+Name: Rahul Verma
+Experience: 2 years
+Location: Pune
+
+Skills:
+- Programming: Java, Perl
+- Domains: Gen AI, Machine Learning
+- Tools: PyTorch, Kubernetes
+
+Experience:
+- Company: Infosys
+- Role: Machine Learning Engineer
+- Duration: 2023–2025
+- Key Work: Worked on Gen AI solutions using Java
+
+Projects:
+- Fraud Detection System
+- Tech Stack: Java, Perl, PyTorch, Kubernetes
+
+Education:
+- B.Tech in Computer Science

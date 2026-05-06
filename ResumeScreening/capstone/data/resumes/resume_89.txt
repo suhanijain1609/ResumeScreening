@@ -1,0 +1,21 @@
+Name: Vikram Nair
+Experience: 11 years
+Location: Chennai
+
+Skills:
+- Programming: Python
+- Domains: Machine Learning
+- Tools: FastAPI, Kubernetes, Spring Boot
+
+Experience:
+- Company: Infosys
+- Role: AI Engineer
+- Duration: 2014–2025
+- Key Work: Worked on Machine Learning solutions using Python
+
+Projects:
+- Fraud Detection System
+- Tech Stack: Python, FastAPI, Kubernetes
+
+Education:
+- B.Tech in Computer Science

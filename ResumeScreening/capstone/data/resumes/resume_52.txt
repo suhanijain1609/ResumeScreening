@@ -1,0 +1,21 @@
+Name: Sanjay Nair
+Experience: 10 years
+Location: Bangalore
+
+Skills:
+- Programming: Java
+- Domains: Gen AI
+- Tools: Azure, Kafka, RabbitMQ, FastAPI
+
+Experience:
+- Company: Tech Mahindra
+- Role: Machine Learning Engineer
+- Duration: 2015–2025
+- Key Work: Worked on Gen AI solutions using Java
+
+Projects:
+- Recommendation System
+- Tech Stack: Java, Azure, Kafka
+
+Education:
+- B.Tech in Computer Science

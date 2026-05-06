@@ -1,0 +1,21 @@
+Name: Vikram Menon
+Experience: 11 years
+Location: Chennai
+
+Skills:
+- Programming: Java, Python, Perl
+- Domains: Gen AI, Machine Learning
+- Tools: Azure, TensorFlow
+
+Experience:
+- Company: HCL
+- Role: Backend Developer
+- Duration: 2014–2025
+- Key Work: Worked on Gen AI solutions using Perl
+
+Projects:
+- Resume Parser
+- Tech Stack: Java, Python, Perl, Azure, TensorFlow
+
+Education:
+- B.Tech in Computer Science

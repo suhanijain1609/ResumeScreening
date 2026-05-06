@@ -1,0 +1,21 @@
+Name: Kavya Agarwal
+Experience: 10 years
+Location: Hyderabad
+
+Skills:
+- Programming: Perl
+- Domains: Gen AI, NLP
+- Tools: Kafka, FastAPI, Docker, TensorFlow
+
+Experience:
+- Company: HCL
+- Role: Backend Developer
+- Duration: 2015–2025
+- Key Work: Worked on NLP solutions using Perl
+
+Projects:
+- Chatbot Application
+- Tech Stack: Perl, Kafka, FastAPI
+
+Education:
+- B.Tech in Computer Science

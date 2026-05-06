@@ -1,0 +1,21 @@
+Name: Manoj Jain
+Experience: 8 years
+Location: Delhi
+
+Skills:
+- Programming: Python, Perl, C++
+- Domains: NLP, Gen AI
+- Tools: Kafka, FastAPI, Azure, RabbitMQ
+
+Experience:
+- Company: Cognizant
+- Role: Data Scientist
+- Duration: 2017–2025
+- Key Work: Worked on NLP solutions using Python
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: Python, Perl, C++, Kafka, FastAPI
+
+Education:
+- B.Tech in Computer Science

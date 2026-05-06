@@ -1,0 +1,21 @@
+Name: Ritu Gupta
+Experience: 9 years
+Location: Hyderabad
+
+Skills:
+- Programming: Perl
+- Domains: Data Science, Backend Systems
+- Tools: Kafka, PyTorch
+
+Experience:
+- Company: Infosys
+- Role: Senior Software Engineer
+- Duration: 2016–2025
+- Key Work: Worked on Data Science solutions using Perl
+
+Projects:
+- Resume Parser
+- Tech Stack: Perl, Kafka, PyTorch
+
+Education:
+- B.Tech in Computer Science

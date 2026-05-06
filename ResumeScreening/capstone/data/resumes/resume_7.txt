@@ -1,0 +1,21 @@
+Name: Sneha Nair
+Experience: 7 years
+Location: Chennai
+
+Skills:
+- Programming: C++, C#, Python
+- Domains: Data Science, Backend Systems
+- Tools: Spring Boot, Docker, AWS, TensorFlow
+
+Experience:
+- Company: Tech Mahindra
+- Role: Software Engineer
+- Duration: 2018–2025
+- Key Work: Worked on Backend Systems solutions using C++
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: C++, C#, Python, Spring Boot, Docker
+
+Education:
+- B.Tech in Computer Science

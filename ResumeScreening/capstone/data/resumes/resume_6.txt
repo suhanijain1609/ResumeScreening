@@ -1,0 +1,21 @@
+Name: Pooja Verma
+Experience: 10 years
+Location: Chennai
+
+Skills:
+- Programming: C#, Python, Java
+- Domains: Machine Learning
+- Tools: Kubernetes, TensorFlow
+
+Experience:
+- Company: Tech Mahindra
+- Role: AI Engineer
+- Duration: 2015–2025
+- Key Work: Worked on Machine Learning solutions using C#
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: C#, Python, Java, Kubernetes, TensorFlow
+
+Education:
+- B.Tech in Computer Science

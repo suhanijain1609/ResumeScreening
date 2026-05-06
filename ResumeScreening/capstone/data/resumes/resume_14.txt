@@ -1,0 +1,21 @@
+Name: Vikram Agarwal
+Experience: 12 years
+Location: Bangalore
+
+Skills:
+- Programming: C#
+- Domains: Data Science, Gen AI
+- Tools: Azure, Kafka
+
+Experience:
+- Company: TCS
+- Role: Backend Developer
+- Duration: 2013–2025
+- Key Work: Worked on Data Science solutions using C#
+
+Projects:
+- Fraud Detection System
+- Tech Stack: C#, Azure, Kafka
+
+Education:
+- B.Tech in Computer Science

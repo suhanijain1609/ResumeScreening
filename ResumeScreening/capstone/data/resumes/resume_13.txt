@@ -1,0 +1,21 @@
+Name: Neha Sharma
+Experience: 2 years
+Location: Delhi
+
+Skills:
+- Programming: Python, Java, C++
+- Domains: Backend Systems, Machine Learning
+- Tools: Kubernetes, TensorFlow, AWS, Kafka
+
+Experience:
+- Company: Accenture
+- Role: Data Scientist
+- Duration: 2023–2025
+- Key Work: Worked on Backend Systems solutions using Python
+
+Projects:
+- Fraud Detection System
+- Tech Stack: Python, Java, C++, Kubernetes, TensorFlow
+
+Education:
+- B.Tech in Computer Science

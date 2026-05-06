@@ -1,0 +1,21 @@
+Name: Divya Gupta
+Experience: 7 years
+Location: Chennai
+
+Skills:
+- Programming: C#, Perl, Java
+- Domains: Data Science
+- Tools: Kubernetes, TensorFlow, Azure
+
+Experience:
+- Company: TCS
+- Role: Software Engineer
+- Duration: 2018–2025
+- Key Work: Worked on Data Science solutions using Java
+
+Projects:
+- Recommendation System
+- Tech Stack: C#, Perl, Java, Kubernetes, TensorFlow
+
+Education:
+- B.Tech in Computer Science

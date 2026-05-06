@@ -1,0 +1,21 @@
+Name: Meera Singh
+Experience: 8 years
+Location: Delhi
+
+Skills:
+- Programming: Perl
+- Domains: Backend Systems
+- Tools: AWS, Azure, Kafka, Docker
+
+Experience:
+- Company: Cognizant
+- Role: Senior Software Engineer
+- Duration: 2017–2025
+- Key Work: Worked on Backend Systems solutions using Perl
+
+Projects:
+- Chatbot Application
+- Tech Stack: Perl, AWS, Azure
+
+Education:
+- B.Tech in Computer Science

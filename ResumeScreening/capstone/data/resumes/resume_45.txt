@@ -1,0 +1,21 @@
+Name: Anjali Verma
+Experience: 5 years
+Location: Pune
+
+Skills:
+- Programming: Perl, Python
+- Domains: Data Science
+- Tools: Kafka, RabbitMQ
+
+Experience:
+- Company: Cognizant
+- Role: Data Scientist
+- Duration: 2020–2025
+- Key Work: Worked on Data Science solutions using Perl
+
+Projects:
+- Chatbot Application
+- Tech Stack: Perl, Python, Kafka, RabbitMQ
+
+Education:
+- B.Tech in Computer Science

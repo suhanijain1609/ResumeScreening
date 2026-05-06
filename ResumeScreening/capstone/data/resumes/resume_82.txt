@@ -1,0 +1,21 @@
+Name: Ritu Reddy
+Experience: 1 years
+Location: Pune
+
+Skills:
+- Programming: Python
+- Domains: Machine Learning, NLP
+- Tools: Azure, PyTorch
+
+Experience:
+- Company: Tech Mahindra
+- Role: Software Engineer
+- Duration: 2024–2025
+- Key Work: Worked on NLP solutions using Python
+
+Projects:
+- Chatbot Application
+- Tech Stack: Python, Azure, PyTorch
+
+Education:
+- B.Tech in Computer Science

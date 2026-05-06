@@ -1,0 +1,21 @@
+Name: Manoj Nair
+Experience: 11 years
+Location: Pune
+
+Skills:
+- Programming: C++, Perl, Java
+- Domains: Data Science, Machine Learning
+- Tools: Kafka, Kubernetes, RabbitMQ
+
+Experience:
+- Company: Wipro
+- Role: Software Engineer
+- Duration: 2014–2025
+- Key Work: Worked on Data Science solutions using C++
+
+Projects:
+- Fraud Detection System
+- Tech Stack: C++, Perl, Java, Kafka, Kubernetes
+
+Education:
+- B.Tech in Computer Science

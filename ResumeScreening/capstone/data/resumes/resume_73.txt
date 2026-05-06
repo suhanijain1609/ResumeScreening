@@ -1,0 +1,21 @@
+Name: Sanjay Kumar
+Experience: 9 years
+Location: Hyderabad
+
+Skills:
+- Programming: C++, Python
+- Domains: Backend Systems
+- Tools: Docker, PyTorch, TensorFlow
+
+Experience:
+- Company: TCS
+- Role: Software Engineer
+- Duration: 2016–2025
+- Key Work: Worked on Backend Systems solutions using Python
+
+Projects:
+- Fraud Detection System
+- Tech Stack: C++, Python, Docker, PyTorch
+
+Education:
+- B.Tech in Computer Science

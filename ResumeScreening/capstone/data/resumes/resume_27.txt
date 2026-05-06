@@ -1,0 +1,21 @@
+Name: Anjali Mehta
+Experience: 3 years
+Location: Bangalore
+
+Skills:
+- Programming: C#
+- Domains: Gen AI
+- Tools: PyTorch, Docker, Azure
+
+Experience:
+- Company: Cognizant
+- Role: AI Engineer
+- Duration: 2022–2025
+- Key Work: Worked on Gen AI solutions using C#
+
+Projects:
+- Real-time Analytics Pipeline
+- Tech Stack: C#, PyTorch, Docker
+
+Education:
+- B.Tech in Computer Science
